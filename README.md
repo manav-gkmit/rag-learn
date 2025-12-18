@@ -5,6 +5,10 @@ To run the project for yourself ensure a running PostgreSQL server with pgvector
 ```sh
 git clone https://github.com/manav-gkmit/rag-learn
 cd rag-learn
+
+python3 -m venv venv
+source venv/bin/activate
+pip3 install -r requirements.txt
 ```
 
 ```sh
