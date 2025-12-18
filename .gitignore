@@ -1,0 +1,6 @@
+data/
+.env
+.DS_STORE
+rag.ipynb
+venv/
+__pycache__
